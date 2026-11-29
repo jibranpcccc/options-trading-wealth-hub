@@ -1,5 +1,24 @@
 [
   {
+    "id": "reddit-futurestrading",
+    "title": "r/FuturesTrading Micro Contracts",
+    "platform": "Reddit",
+    "category": "Futures Market",
+    "memberCount": "110,000+ members",
+    "description": "Index futures trading (/ES, /NQ, /RTY), overnight margin requirements, DOM order entry, and market profile.",
+    "joinUrl": "https://www.reddit.com/r/FuturesTrading/",
+    "tags": [
+      "futures",
+      "es",
+      "nq",
+      "market-profile"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-29"
+  },
+  {
     "id": "reddit-tradingview",
     "title": "r/TradingView Pine Script Hub",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-26"
   },
   {
@@ -1157,24 +1176,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "reddit-futurestrading",
-    "title": "r/FuturesTrading Micro Contracts",
-    "platform": "Reddit",
-    "category": "Futures Market",
-    "memberCount": "110,000+ members",
-    "description": "Index futures trading (/ES, /NQ, /RTY), overnight margin requirements, DOM order entry, and market profile.",
-    "joinUrl": "https://www.reddit.com/r/FuturesTrading/",
-    "tags": [
-      "futures",
-      "es",
-      "nq",
-      "market-profile"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "reddit-dividends",
