@@ -1,5 +1,24 @@
 [
   {
+    "id": "reddit-valueinvesting",
+    "title": "r/ValueInvesting Margin of Safety",
+    "platform": "Reddit",
+    "category": "Fundamental Analysis",
+    "memberCount": "210,000+ members",
+    "description": "Margin of safety, discounted cash flow (DCF) modeling, balance sheet forensics, and competitive moats.",
+    "joinUrl": "https://www.reddit.com/r/ValueInvesting/",
+    "tags": [
+      "value-investing",
+      "buffett",
+      "dcf",
+      "valuation"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "id": "reddit-fire",
     "title": "r/financialindependence FIRE Hub",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -1214,24 +1233,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "reddit-valueinvesting",
-    "title": "r/ValueInvesting Margin of Safety",
-    "platform": "Reddit",
-    "category": "Fundamental Analysis",
-    "memberCount": "210,000+ members",
-    "description": "Margin of safety, discounted cash flow (DCF) modeling, balance sheet forensics, and competitive moats.",
-    "joinUrl": "https://www.reddit.com/r/ValueInvesting/",
-    "tags": [
-      "value-investing",
-      "buffett",
-      "dcf",
-      "valuation"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "reddit-personalfinance",
