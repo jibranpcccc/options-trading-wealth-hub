@@ -1,5 +1,24 @@
 [
   {
+    "id": "reddit-spacs",
+    "title": "r/SPACs Warrants & Arbitrage",
+    "platform": "Reddit",
+    "category": "Arbitrage",
+    "memberCount": "195,000+ members",
+    "description": "Special Purpose Acquisition Companies, NAV floor arbitrage, warrant redemption mechanics, and de-SPAC analysis.",
+    "joinUrl": "https://www.reddit.com/r/SPACs/",
+    "tags": [
+      "spacs",
+      "arbitrage",
+      "warrants",
+      "equities"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "reddit-technicalanalysis",
     "title": "r/technicalanalysis Chart Patterns",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -1328,24 +1347,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "reddit-spacs",
-    "title": "r/SPACs Warrants & Arbitrage",
-    "platform": "Reddit",
-    "category": "Arbitrage",
-    "memberCount": "195,000+ members",
-    "description": "Special Purpose Acquisition Companies, NAV floor arbitrage, warrant redemption mechanics, and de-SPAC analysis.",
-    "joinUrl": "https://www.reddit.com/r/SPACs/",
-    "tags": [
-      "spacs",
-      "arbitrage",
-      "warrants",
-      "equities"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "reddit-pennystocks",
