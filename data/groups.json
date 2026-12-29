@@ -1,5 +1,24 @@
 [
   {
+    "id": "discord-wsb",
+    "title": "WallStreetBets Official Discord",
+    "platform": "Discord",
+    "category": "0DTE & Momentum",
+    "memberCount": "520,000+ members",
+    "description": "The official WSB community server for real-time market chatter, earnings threads, and options momentum.",
+    "joinUrl": "https://discord.gg/wallstreetbets",
+    "tags": [
+      "wsb",
+      "discord",
+      "momentum",
+      "chat"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-29"
+  },
+  {
     "id": "discord-futures",
     "title": "Futures Trading Elite Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-28"
   },
   {
@@ -1423,24 +1442,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "discord-wsb",
-    "title": "WallStreetBets Official Discord",
-    "platform": "Discord",
-    "category": "0DTE & Momentum",
-    "memberCount": "520,000+ members",
-    "description": "The official WSB community server for real-time market chatter, earnings threads, and options momentum.",
-    "joinUrl": "https://discord.gg/wallstreetbets",
-    "tags": [
-      "wsb",
-      "discord",
-      "momentum",
-      "chat"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "telegram-options",
