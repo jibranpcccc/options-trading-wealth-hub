@@ -1,5 +1,24 @@
 [
   {
+    "id": "telegram-wsb",
+    "title": "WallStreetBets News Telegram",
+    "platform": "Telegram",
+    "category": "Market Intelligence",
+    "memberCount": "95,000+ members",
+    "description": "Curated market highlights, trending ticker mentions, and earnings sentiment summaries.",
+    "joinUrl": "https://t.me/wallstreetbets",
+    "tags": [
+      "wsb",
+      "telegram",
+      "trending",
+      "feed"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "telegram-options",
     "title": "Options Trading Signals Telegram",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1461,24 +1480,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "telegram-wsb",
-    "title": "WallStreetBets News Telegram",
-    "platform": "Telegram",
-    "category": "Market Intelligence",
-    "memberCount": "95,000+ members",
-    "description": "Curated market highlights, trending ticker mentions, and earnings sentiment summaries.",
-    "joinUrl": "https://t.me/wallstreetbets",
-    "tags": [
-      "wsb",
-      "telegram",
-      "trending",
-      "feed"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "telegram-bloomberg",
